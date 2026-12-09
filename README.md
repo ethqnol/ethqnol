@@ -13,8 +13,8 @@ I'm an undergraduate studying Computer Science and Operations Research at Northw
 
 <a href="https://github.com/ethqnol/strata-mojo">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ethqnol&repo=strata-mojo&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ethqnol&repo=strata-mojo&theme=default" />
-    <img alt="ethqnol/strata-mojo" src="https://github-readme-stats.vercel.app/api/pin/?username=ethqnol&repo=strata-mojo&theme=default" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/strata-mojo-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/strata-mojo-light.svg" />
+    <img alt="ethqnol/strata-mojo" src="./assets/strata-mojo-light.svg" />
   </picture>
 </a>
